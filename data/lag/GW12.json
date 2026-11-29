@@ -10,7 +10,7 @@
    ],
    "chip": null,
    "fornavn": "Hans Magnus",
-   "gw_poeng": 32,
+   "gw_poeng": 33,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "N.Jackson",
@@ -138,14 +138,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Isak",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -228,7 +226,7 @@
    ],
    "chip": null,
    "fornavn": "Are",
-   "gw_poeng": 19,
+   "gw_poeng": 23,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Muharemović",
@@ -360,14 +358,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -486,7 +482,7 @@
    ],
    "chip": "Wildcard",
    "fornavn": "Lasse",
-   "gw_poeng": 35,
+   "gw_poeng": 40,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Calvert-Lewin",
@@ -588,14 +584,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -614,14 +608,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Isak",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -704,7 +696,7 @@
    ],
    "chip": null,
    "fornavn": "Aasmund",
-   "gw_poeng": 2,
+   "gw_poeng": 8,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Isak",
@@ -770,14 +762,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -838,14 +828,12 @@
     {
      "kaptein": true,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Isak",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -930,7 +918,7 @@
    ],
    "chip": null,
    "fornavn": "Didrik",
-   "gw_poeng": 12,
+   "gw_poeng": 16,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1008,14 +996,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1154,7 +1140,7 @@
    ],
    "chip": null,
    "fornavn": "Jarle Andre",
-   "gw_poeng": 4,
+   "gw_poeng": 10,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1192,14 +1178,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Jacquet",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1260,14 +1244,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1300,14 +1282,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Isak",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": true
     },
@@ -1375,7 +1355,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Torbjørn",
-   "gw_poeng": 15,
+   "gw_poeng": 17,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Groß",
@@ -1413,14 +1393,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Virgil",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1503,14 +1481,12 @@
     {
      "kaptein": false,
      "lag_kode": 11,
-     "motstander": [
-      "LIV (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Barry",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1545,9 +1521,7 @@
     {
      "kaptein": false,
      "lag_kode": 11,
-     "motstander": [
-      "LIV (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Tarkowski",
      "poeng": 0,
@@ -1590,7 +1564,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Olav",
-   "gw_poeng": 7,
+   "gw_poeng": 13,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Isak",
@@ -1684,14 +1658,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": true
     },
@@ -1712,14 +1684,12 @@
     {
      "kaptein": true,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Isak",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1824,7 +1794,7 @@
    ],
    "chip": null,
    "fornavn": "Henrik",
-   "gw_poeng": 11,
+   "gw_poeng": 20,
    "har_beste_gw": true,
    "har_verste_gw": false,
    "kaptein": "Wirtz",
@@ -1834,14 +1804,12 @@
     {
      "kaptein": false,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "A.Becker",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1890,14 +1858,12 @@
     {
      "kaptein": true,
      "lag_kode": 14,
-     "motstander": [
-      "EVE (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 8,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
