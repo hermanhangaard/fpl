@@ -5,7 +5,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Hans Magnus",
-   "gw_poeng": 13,
+   "gw_poeng": 26,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Bogle",
@@ -108,7 +108,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Rudoni",
-     "poeng": 1,
+     "poeng": 8,
      "posisjon": 8,
      "spilt": true,
      "type": 3,
@@ -141,42 +141,36 @@
     {
      "kaptein": false,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Verbruggen",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Groß",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -223,7 +217,7 @@
    ],
    "chip": null,
    "fornavn": "Are",
-   "gw_poeng": 27,
+   "gw_poeng": 54,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Calvert-Lewin",
@@ -233,14 +227,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -345,14 +337,12 @@
     {
      "kaptein": false,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": true
     },
@@ -362,7 +352,7 @@
      "motstander": null,
      "mult": 2,
      "navn": "Calvert-Lewin",
-     "poeng": 14,
+     "poeng": 26,
      "posisjon": 11,
      "spilt": true,
      "type": 4,
@@ -385,14 +375,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Groß",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -432,7 +420,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Lasse",
-   "gw_poeng": 23,
+   "gw_poeng": 65,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "B.Fernandes",
@@ -466,14 +454,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -521,7 +507,7 @@
      "motstander": null,
      "mult": 2,
      "navn": "B.Fernandes",
-     "poeng": 2,
+     "poeng": 32,
      "posisjon": 7,
      "spilt": true,
      "type": 3,
@@ -545,7 +531,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Calvert-Lewin",
-     "poeng": 7,
+     "poeng": 13,
      "posisjon": 9,
      "spilt": true,
      "type": 4,
@@ -592,14 +578,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Groß",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -642,7 +626,7 @@
    ],
    "chip": null,
    "fornavn": "Aasmund",
-   "gw_poeng": 6,
+   "gw_poeng": 33,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -652,28 +636,24 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 94,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Ajer",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 2,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -720,14 +700,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Groß",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -737,7 +715,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Mbeumo",
-     "poeng": 1,
+     "poeng": 2,
      "posisjon": 7,
      "spilt": true,
      "type": 3,
@@ -784,14 +762,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 12,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -868,7 +844,7 @@
    ],
    "chip": null,
    "fornavn": "Didrik",
-   "gw_poeng": 14,
+   "gw_poeng": 44,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -878,28 +854,24 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 2,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -968,14 +940,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Groß",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -994,14 +964,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 12,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1046,14 +1014,12 @@
     {
      "kaptein": false,
      "lag_kode": 94,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Schade",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 14,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1063,7 +1029,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Davis",
-     "poeng": 2,
+     "poeng": 1,
      "posisjon": 15,
      "spilt": true,
      "type": 2,
@@ -1086,7 +1052,7 @@
    ],
    "chip": null,
    "fornavn": "Jarle Andre",
-   "gw_poeng": 9,
+   "gw_poeng": 30,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1096,14 +1062,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1212,14 +1176,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 12,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1250,28 +1212,24 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "De Cuyper",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Groß",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 14,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1281,7 +1239,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Egan",
-     "poeng": 6,
+     "poeng": 8,
      "posisjon": 15,
      "spilt": true,
      "type": 2,
@@ -1312,7 +1270,7 @@
    ],
    "chip": null,
    "fornavn": "Torbjørn",
-   "gw_poeng": 2,
+   "gw_poeng": 29,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Groß",
@@ -1322,14 +1280,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1362,14 +1318,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1402,14 +1356,12 @@
     {
      "kaptein": true,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Groß",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1454,14 +1406,12 @@
     {
      "kaptein": false,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": true
     },
@@ -1497,7 +1447,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Diop",
-     "poeng": 2,
+     "poeng": 1,
      "posisjon": 14,
      "spilt": true,
      "type": 2,
@@ -1523,7 +1473,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Olav",
-   "gw_poeng": 11,
+   "gw_poeng": 48,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1533,14 +1483,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Verbruggen",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1561,14 +1509,12 @@
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "De Cuyper",
-     "poeng": 0,
+     "poeng": 6,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1589,28 +1535,24 @@
     {
      "kaptein": false,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Cherki",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Groß",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1658,7 +1600,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Calvert-Lewin",
-     "poeng": 7,
+     "poeng": 13,
      "posisjon": 10,
      "spilt": true,
      "type": 4,
@@ -1667,42 +1609,36 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 12,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 94,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Kelleher",
-     "poeng": 0,
+     "poeng": 5,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Guéhi",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1712,7 +1648,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Ajayi",
-     "poeng": 8,
+     "poeng": 9,
      "posisjon": 14,
      "spilt": true,
      "type": 2,
@@ -1771,7 +1707,7 @@
    ],
    "chip": "Free Hit",
    "fornavn": "Henrik",
-   "gw_poeng": 21,
+   "gw_poeng": 54,
    "har_beste_gw": true,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1870,7 +1806,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "B.Fernandes",
-     "poeng": 1,
+     "poeng": 16,
      "posisjon": 8,
      "spilt": true,
      "type": 3,
@@ -1882,7 +1818,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Calvert-Lewin",
-     "poeng": 7,
+     "poeng": 13,
      "posisjon": 9,
      "spilt": true,
      "type": 4,
@@ -1903,28 +1839,24 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "BRE (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 12,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 36,
-     "motstander": [
-      "NFO (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Verbruggen",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1957,14 +1889,12 @@
     {
      "kaptein": false,
      "lag_kode": 94,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Ajer",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 15,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     }
