@@ -51,9 +51,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
@@ -241,9 +239,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
@@ -351,14 +347,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Kinsky",
      "poeng": 0,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -416,14 +410,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Kinsky",
      "poeng": 0,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -454,9 +446,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
@@ -632,9 +622,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
@@ -754,14 +742,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Kinsky",
      "poeng": 0,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -951,14 +937,12 @@
     {
      "kaptein": false,
      "lag_kode": 88,
-     "motstander": [
-      "TOT (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Tzolakis",
-     "poeng": 0,
+     "poeng": 10,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1153,14 +1137,12 @@
     {
      "kaptein": false,
      "lag_kode": 88,
-     "motstander": [
-      "TOT (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Tzolakis",
-     "poeng": 0,
+     "poeng": 10,
      "posisjon": 12,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -1191,14 +1173,12 @@
     {
      "kaptein": false,
      "lag_kode": 88,
-     "motstander": [
-      "TOT (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Egan",
-     "poeng": 0,
+     "poeng": 7,
      "posisjon": 15,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     }
@@ -1267,7 +1247,7 @@
    ],
    "chip": "Free Hit",
    "fornavn": "Torbjørn",
-   "gw_poeng": 19,
+   "gw_poeng": 26,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "B.Fernandes",
@@ -1325,14 +1305,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Maddison",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1375,28 +1353,24 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Marmoush",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 88,
-     "motstander": [
-      "TOT (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "McBurnie",
-     "poeng": 0,
+     "poeng": 4,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": true
     },
@@ -1427,14 +1401,12 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Kudus",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1453,14 +1425,12 @@
     {
      "kaptein": false,
      "lag_kode": 88,
-     "motstander": [
-      "TOT (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Egan",
-     "poeng": 0,
+     "poeng": 7,
      "posisjon": 15,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     }
@@ -1638,28 +1608,24 @@
     {
      "kaptein": false,
      "lag_kode": 88,
-     "motstander": [
-      "TOT (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Ajayi",
-     "poeng": 0,
+     "poeng": 9,
      "posisjon": 14,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 88,
-     "motstander": [
-      "TOT (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Slater",
-     "poeng": 0,
+     "poeng": 3,
      "posisjon": 15,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     }
@@ -1722,9 +1688,7 @@
     {
      "kaptein": false,
      "lag_kode": 6,
-     "motstander": [
-      "HUL (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Van Hecke",
      "poeng": 0,
