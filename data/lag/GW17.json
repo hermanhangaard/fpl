@@ -10,7 +10,7 @@
    ],
    "chip": null,
    "fornavn": "Hans Magnus",
-   "gw_poeng": 32,
+   "gw_poeng": 45,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Palmer",
@@ -60,14 +60,12 @@
     {
      "kaptein": false,
      "lag_kode": 4,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Hall",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -150,14 +148,12 @@
     {
      "kaptein": false,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 12,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": true
     },
@@ -276,7 +272,7 @@
    ],
    "chip": "Wildcard",
    "fornavn": "Are",
-   "gw_poeng": 29,
+   "gw_poeng": 56,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -313,7 +309,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Jacquet",
-     "poeng": 1,
+     "poeng": 2,
      "posisjon": 3,
      "spilt": true,
      "type": 2,
@@ -346,14 +342,12 @@
     {
      "kaptein": false,
      "lag_kode": 4,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Barnes",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -398,14 +392,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 24,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -441,9 +433,9 @@
      "motstander": null,
      "mult": 0,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -465,7 +457,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Ajayi",
-     "poeng": 1,
+     "poeng": 4,
      "posisjon": 15,
      "spilt": true,
      "type": 2,
@@ -479,7 +471,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Lasse",
-   "gw_poeng": 31,
+   "gw_poeng": 56,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -592,9 +584,9 @@
      "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -613,14 +605,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 24,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -639,14 +629,12 @@
     {
      "kaptein": false,
      "lag_kode": 4,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Barnes",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -689,7 +677,7 @@
    ],
    "chip": null,
    "fornavn": "Aasmund",
-   "gw_poeng": 25,
+   "gw_poeng": 50,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -752,9 +740,9 @@
      "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -801,14 +789,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 24,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -899,7 +885,7 @@
    ],
    "chip": null,
    "fornavn": "Didrik",
-   "gw_poeng": 36,
+   "gw_poeng": 61,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -986,9 +972,9 @@
      "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": true
     },
@@ -1023,14 +1009,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 24,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1052,7 +1036,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Tzolakis",
-     "poeng": 3,
+     "poeng": 4,
      "posisjon": 12,
      "spilt": true,
      "type": 1,
@@ -1109,7 +1093,7 @@
    ],
    "chip": null,
    "fornavn": "Jarle Andre",
-   "gw_poeng": 25,
+   "gw_poeng": 53,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1146,7 +1130,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Jacquet",
-     "poeng": 1,
+     "poeng": 2,
      "posisjon": 3,
      "spilt": true,
      "type": 2,
@@ -1186,9 +1170,9 @@
      "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1207,14 +1191,12 @@
     {
      "kaptein": false,
      "lag_kode": 4,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Barnes",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1233,14 +1215,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 24,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1262,7 +1242,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Tzolakis",
-     "poeng": 3,
+     "poeng": 4,
      "posisjon": 12,
      "spilt": true,
      "type": 1,
@@ -1298,7 +1278,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Egan",
-     "poeng": 1,
+     "poeng": 8,
      "posisjon": 15,
      "spilt": true,
      "type": 2,
@@ -1312,7 +1292,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Torbjørn",
-   "gw_poeng": 32,
+   "gw_poeng": 46,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Groß",
@@ -1372,14 +1352,12 @@
     {
      "kaptein": false,
      "lag_kode": 4,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Hall",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1413,9 +1391,9 @@
      "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1448,14 +1426,12 @@
     {
      "kaptein": false,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 12,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": true
     },
@@ -1520,7 +1496,7 @@
    ],
    "chip": null,
    "fornavn": "Olav",
-   "gw_poeng": 31,
+   "gw_poeng": 56,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1582,14 +1558,12 @@
     {
      "kaptein": false,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Cherki",
      "poeng": 0,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1611,9 +1585,9 @@
      "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": true
     },
@@ -1658,14 +1632,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 24,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1684,14 +1656,12 @@
     {
      "kaptein": false,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 0,
      "navn": "Guéhi",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 13,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1701,7 +1671,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "Ajayi",
-     "poeng": 1,
+     "poeng": 4,
      "posisjon": 14,
      "spilt": true,
      "type": 2,
@@ -1732,7 +1702,7 @@
    ],
    "chip": "Bench Boost",
    "fornavn": "Henrik",
-   "gw_poeng": 41,
+   "gw_poeng": 69,
    "har_beste_gw": true,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1809,9 +1779,9 @@
      "motstander": null,
      "mult": 1,
      "navn": "Wirtz",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 6,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1842,14 +1812,12 @@
     {
      "kaptein": false,
      "lag_kode": 4,
-     "motstander": [
-      "MCI (H)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Barnes",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 9,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1868,14 +1836,12 @@
     {
      "kaptein": true,
      "lag_kode": 43,
-     "motstander": [
-      "NEW (A)"
-     ],
+     "motstander": null,
      "mult": 2,
      "navn": "Haaland",
-     "poeng": 0,
+     "poeng": 24,
      "posisjon": 11,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1885,7 +1851,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "A.Becker",
-     "poeng": 1,
+     "poeng": 2,
      "posisjon": 12,
      "spilt": true,
      "type": 1,
