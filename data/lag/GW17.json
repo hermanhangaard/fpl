@@ -10,7 +10,7 @@
    ],
    "chip": null,
    "fornavn": "Hans Magnus",
-   "gw_poeng": 46,
+   "gw_poeng": 59,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Palmer",
@@ -32,9 +32,7 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "J.Timber",
      "poeng": 0,
@@ -46,14 +44,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -75,7 +71,7 @@
      "motstander": null,
      "mult": 2,
      "navn": "Palmer",
-     "poeng": 2,
+     "poeng": 12,
      "posisjon": 5,
      "spilt": true,
      "type": 3,
@@ -96,14 +92,12 @@
     {
      "kaptein": false,
      "lag_kode": 17,
-     "motstander": [
-      "MUN (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Gibbs-White",
-     "poeng": 0,
+     "poeng": 2,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -268,7 +262,7 @@
    ],
    "chip": "Wildcard",
    "fornavn": "Are",
-   "gw_poeng": 65,
+   "gw_poeng": 75,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -350,14 +344,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Ødegaard",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -403,7 +395,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "João Pedro",
-     "poeng": 8,
+     "poeng": 17,
      "posisjon": 11,
      "spilt": true,
      "type": 4,
@@ -465,7 +457,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Lasse",
-   "gw_poeng": 58,
+   "gw_poeng": 63,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -499,14 +491,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Gabriel",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -552,7 +542,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Rogers",
-     "poeng": 1,
+     "poeng": 5,
      "posisjon": 7,
      "spilt": true,
      "type": 3,
@@ -648,7 +638,7 @@
      "motstander": null,
      "mult": 0,
      "navn": "van Ewijk",
-     "poeng": 1,
+     "poeng": 3,
      "posisjon": 15,
      "spilt": true,
      "type": 2,
@@ -667,7 +657,7 @@
    ],
    "chip": null,
    "fornavn": "Aasmund",
-   "gw_poeng": 59,
+   "gw_poeng": 74,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -677,14 +667,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Raya",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 1,
-     "spilt": false,
+     "spilt": true,
      "type": 1,
      "vise": false
     },
@@ -751,14 +739,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Ødegaard",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 7,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -768,7 +754,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Rogers",
-     "poeng": 1,
+     "poeng": 5,
      "posisjon": 8,
      "spilt": true,
      "type": 3,
@@ -792,7 +778,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "João Pedro",
-     "poeng": 8,
+     "poeng": 17,
      "posisjon": 10,
      "spilt": true,
      "type": 4,
@@ -871,7 +857,7 @@
    ],
    "chip": null,
    "fornavn": "Didrik",
-   "gw_poeng": 70,
+   "gw_poeng": 84,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -905,14 +891,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Gabriel",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -970,7 +954,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Rogers",
-     "poeng": 1,
+     "poeng": 5,
      "posisjon": 8,
      "spilt": true,
      "type": 3,
@@ -982,7 +966,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "João Pedro",
-     "poeng": 8,
+     "poeng": 17,
      "posisjon": 9,
      "spilt": true,
      "type": 4,
@@ -1073,7 +1057,7 @@
    ],
    "chip": null,
    "fornavn": "Jarle Andre",
-   "gw_poeng": 53,
+   "gw_poeng": 55,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1119,28 +1103,24 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 4,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Ødegaard",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 5,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1272,7 +1252,7 @@
    "bytter": [],
    "chip": null,
    "fornavn": "Torbjørn",
-   "gw_poeng": 46,
+   "gw_poeng": 48,
    "har_beste_gw": false,
    "har_verste_gw": true,
    "kaptein": "Groß",
@@ -1294,14 +1274,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 2,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1392,14 +1370,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Havertz",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 10,
-     "spilt": false,
+     "spilt": true,
      "type": 4,
      "vise": false
     },
@@ -1476,7 +1452,7 @@
    ],
    "chip": null,
    "fornavn": "Olav",
-   "gw_poeng": 56,
+   "gw_poeng": 58,
    "har_beste_gw": false,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1498,14 +1474,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Calafiori",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 2,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1524,9 +1498,7 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Konsa",
      "poeng": 0,
@@ -1574,14 +1546,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Rice",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 8,
-     "spilt": false,
+     "spilt": true,
      "type": 3,
      "vise": false
     },
@@ -1682,7 +1652,7 @@
    ],
    "chip": "Bench Boost",
    "fornavn": "Henrik",
-   "gw_poeng": 71,
+   "gw_poeng": 76,
    "har_beste_gw": true,
    "har_verste_gw": false,
    "kaptein": "Haaland",
@@ -1716,14 +1686,12 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "White",
-     "poeng": 0,
+     "poeng": 1,
      "posisjon": 3,
-     "spilt": false,
+     "spilt": true,
      "type": 2,
      "vise": false
     },
@@ -1745,7 +1713,7 @@
      "motstander": null,
      "mult": 1,
      "navn": "Rogers",
-     "poeng": 1,
+     "poeng": 5,
      "posisjon": 5,
      "spilt": true,
      "type": 3,
@@ -1850,9 +1818,7 @@
     {
      "kaptein": false,
      "lag_kode": 3,
-     "motstander": [
-      "CRY (A)"
-     ],
+     "motstander": null,
      "mult": 1,
      "navn": "Konsa",
      "poeng": 0,
